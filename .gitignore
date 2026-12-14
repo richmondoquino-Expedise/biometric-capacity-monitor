@@ -1,0 +1,7 @@
+node_modules/
+devices.json
+telegram.env
+pis.conf
+capacity-history.csv
+monitor.log
+.alert-state.json

@@ -1,0 +1,15 @@
+{
+  "_comment": "Devices and site name come from the pooler .env (DTR_DEVICE_IP, DTR_SITECODE). install.sh writes this file; add 'devices' or 'site' only to override the .env.",
+  "envFile": "/home/orangepi/ms-dtr-pooler-v2/.env",
+  "thresholds": { "warn": 80, "crit": 90 },
+  "timeoutMs": 10000,
+  "historyFile": "capacity-history.csv",
+
+  "telegram": {
+    "botToken": "",
+    "chatId": ""
+  },
+  "webhookUrl": "",
+
+  "deviceNames": { "192.168.0.194": "Main Entrance" }
+}

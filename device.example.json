@@ -1,0 +1,16 @@
+{
+  "thresholds": { "warn": 80, "crit": 90 },
+  "timeoutMs": 10000,
+  "historyFile": "./capacity-history.csv",
+  "webhookUrl": "",
+
+  "devices": [
+    { "name": "Main Entrance", "ip": "192.168.1.201", "port": 4370 },
+    {
+      "name": "Warehouse",
+      "ip": "192.168.1.202",
+      "capacity": { "logs": 100000, "users": 3000 }
+    },
+    { "name": "Old Unit (disabled)", "ip": "192.168.1.203", "enabled": false }
+  ]
+}
